@@ -19,15 +19,6 @@ Josh Callander
 ***
 
 
-**Disclaimer:**
-
-By reading and interacting with this documentation, you hereby agree to the terms & conditions [listed here](https://www.teenjobs.co.nz/terms-and-conditions) 
-
-These terms and conditions (the "Terms") are a binding legal agreement between you and Josh Callnder ("we," "us" and "our"). The Terms govern your use of our resources (collectively, our "documentation"). The Terms govern all use of the resources. BY ACCESSING OR USING THE RESOURCES, YOU ACCEPT THESE TERMS. IF YOU DO NOT AGREE WITH THESE TERMS, YOU SHOULD NOT ACCEPT THEM, IN WHICH CASE YOU DO NOT HAVE THE RIGHT TO USE THESE RESOURCES.
-
-
-***
-
 
 **Section One: The Idea & Designing Process**
 
