@@ -12,8 +12,12 @@ Josh Callander
 
 **Sections In This Documentation:**
 
-* Section One - The game idea, etc
-* Section Two - Designing the game and the layout.
-* Section Three - The game idea, etc
-* Section Four - Designing the game and the layout.
+* Section One - Planning possible game ideas.
+* Section Two - Game purpose and why I choose it.
+* Section Three - Designing the game and the layout.
+* Section Four - other stuff
+
+* Section - Final game.
+* Section - Conclusion.
+
 
