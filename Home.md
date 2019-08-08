@@ -1,1 +1,17 @@
-Welcome to the Computer-Science-Programming-Internal wiki!
+# Welcome To Josh's Computer Science Programming Internal Documentation
+
+I came into this internal not knowing anything about programming in C# and after completing this internal, I feel that I have learnt lots about C# and programming in general.
+
+Thank you, I greatly appreciate your time to teach me and read through my C# programming documentation.
+
+Josh Callander
+
+
+***
+
+
+**This Documentation Covers:**
+
+* How I came up with the game idea and the process of designing the game.
+* More stuff
+
