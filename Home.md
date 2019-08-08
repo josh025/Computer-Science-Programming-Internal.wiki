@@ -1,4 +1,4 @@
-# Welcome To Josh's Computer Science Programming Internal Documentation
+# Josh Callander's Computer Science Programming Internal Documentation
 
 I came into this internal not knowing anything about programming in C# and after completing this internal, I feel that I have learnt lots about C# and programming in general.
 
@@ -10,7 +10,7 @@ Josh Callander
 ***
 
 
-**Sections In This Documentation:**
+**Documentation Sections:**
 
 * Section One - Planning possible game ideas.
 * Section Two - Game purpose and why I choose it.
