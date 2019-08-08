@@ -10,8 +10,10 @@ Josh Callander
 ***
 
 
-**This Documentation Covers:**
+**Sections In This Documentation:**
 
-* How I came up with the game idea and the process of designing the game.
-* More stuff
+* Section One - The game idea, etc
+* Section Two - Designing the game and the layout.
+* Section Three - The game idea, etc
+* Section Four - Designing the game and the layout.
 
