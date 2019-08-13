@@ -1,10 +1,10 @@
 # Possible game ideas include:
 
-* Snake
-* Monopoly like game
-* Mario game
-* Crossy road
-* Dodge game
+* Snake Game
+* Monopoly Game
+* Mario Game
+* Crossy Road Game
+* Dodge Game
 
 
 ***
@@ -32,3 +32,11 @@ Mario would be a fairly simple game to make and would be very effective. The rea
 **Crossy Road:**
 
 Crossy Road is a game that is very effective and I would enjoy making the game, however, other people in the class are doing this game and I would like to do a game that is fairly original and is 
+
+
+
+**Dodge Game:**
+
+The Dodge Game is a fairly unoriginal game as it would incorporate the main key ideas from the tutorial game. If I did decide to choose this game then I could very easily incorporate other new features that are not in the tutorial.
+
+This is the idea that I probably like the most, as it is an achievable concept, that could easily be added some very advanced features that would help to get an excellence grade for the game part of the internal.
