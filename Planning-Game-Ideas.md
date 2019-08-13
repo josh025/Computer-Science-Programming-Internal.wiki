@@ -31,7 +31,7 @@ Mario would be a fairly simple game to make and would be very effective. The rea
 
 **Crossy Road:**
 
-Crossy Road is a game that is very effective and I would enjoy making the game, however, other people in the class are doing this game and I would like to do a game that is fairly original and is 
+Crossy Road is a game that is very effective and I would enjoy making the game, however, other people in the class are doing this game and I would like to do a game that is fairly original. If I did decide to do this game then I could easily add some cool features that are not included in the tutorial to get the excellence grade. This game would be reasonably easy to make, as the basis of the code is in the tutorial, with some added features the game would work very well. 
 
 
 
