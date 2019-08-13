@@ -38,3 +38,10 @@ Crossy Road is a game that is very effective and I would enjoy making the game, 
 **Dodge Game:**
 
 The Dodge Game is a fairly unoriginal game as it would incorporate the main key ideas from the tutorial game. This is the idea that I probably like the most, and if I did decide to choose this game then I could very easily incorporate other new features that are not in the tutorial. This game is an achievable concept, that could easily be added some very advanced features that would help to get an excellence grade for the game part of the internal.
+
+
+***
+
+# Decided game:
+
+The game that I have decided to make for my internal is the dodge game, this is because of the potential for the game with all the added extra features. The game will be based around dodging sharks using a surfer and will have added features such as a mystery bottle, which contains a secret advantage/ disadvantage.
