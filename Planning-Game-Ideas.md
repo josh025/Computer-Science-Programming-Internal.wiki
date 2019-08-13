@@ -44,4 +44,4 @@ The Dodge Game is a fairly unoriginal game as it would incorporate the main key 
 
 # Decided game:
 
-The game that I have decided to make for my internal is the dodge game, this is because of the potential for the game with all the added extra features. The game will be based around dodging sharks using a surfer and will have added features such as a mystery bottle, which contains a secret advantage/ disadvantage.
+The game that I have decided to make for my internal is the dodge game, this is because of the potential for the game with all the added extra features. The game will be based around dodging sharks using a surfer and will have added features such as a mystery bottle, which contains a secret advantage/ disadvantage. This game is designed to be a fun game for children aged 5-12, which is the specific target market for my game. I personally would have enjoyed playing while I was within the age range of my game. 
