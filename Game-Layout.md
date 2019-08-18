@@ -6,3 +6,5 @@ I have decided to lay my game out with an entrance screen, with the game instruc
 This is the progress of how the game works:
 
 ![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/on%20load.jpg?raw=true)
+
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/on%20load.PNG?raw=true)
