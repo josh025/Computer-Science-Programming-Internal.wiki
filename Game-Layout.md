@@ -6,6 +6,8 @@ I have decided to lay my game out with an entrance screen, with the game instruc
 * Medium - 3 lives
 * Hard - 1 life
 
+I have decided to add a mystery bottle, which contains an advantage/ disadvantage for the player, including adding and removing lives. The good outcome is more popular than the disadvantage to encourage the player to try to get to the bottle and make it a useful feature to the game.
+
 
 This is the progress of how the game works:
 
