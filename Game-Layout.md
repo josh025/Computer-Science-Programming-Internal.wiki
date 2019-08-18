@@ -5,6 +5,10 @@ I have decided to lay my game out with an entrance screen, with the game instruc
 
 This is the progress of how the game works:
 
-![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/on%20load.jpg?raw=true)
-
 ![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/on%20load.PNG?raw=true)
+
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/timer%20countdown.PNG?raw=true)
+
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/game%20in%20play.PNG?raw=true)
+
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/play%20game%20opening.PNG?raw=true)
