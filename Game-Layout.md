@@ -9,6 +9,6 @@ This is the progress of how the game works:
 
 ![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/timer%20countdown.PNG?raw=true)
 
-![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/game%20in%20play.PNG?raw=true)
-
 ![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/play%20game%20opening.PNG?raw=true)
+
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/game%20in%20play.PNG?raw=true)
