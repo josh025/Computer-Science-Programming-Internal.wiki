@@ -4,4 +4,5 @@ I have decided to lay my game out with an entrance screen, with the game instruc
 
 
 This is the progress of how the game works:
-![](Computer-Science-Programming-Internal/photos/on load.PNG)
+
+![](photos/on load.jpg)
