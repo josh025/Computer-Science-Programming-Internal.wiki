@@ -10,7 +10,7 @@
 
 
 
-**End-User/ Functuallity -** The game design has been well thought through in detail to different options on how to make the game simple and easy to use for all players. The opening screen for the game has clear instructions. All features are clearly labelled and laid out neatly. Instructions are available if the player needs it, at the click of a button.
+**End-User/ Functuallity -** The game design has been well thought through in detail to different options on how to make the game simple and easy to use for all players. The opening screen for the game has clear instructions, telling the user everything they need to know about how to play the game. All text boxes are clearly labelled for the user to be self-explanatory for the user such as lives count, level and score counts. 
 
 
 
