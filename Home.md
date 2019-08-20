@@ -16,6 +16,4 @@ Josh Callander
 * Section Two - Game Layout - Planning layout ideas and designing the game to suit the end-user target demographic.
 * Section Three - Notes & Planning - Planning and notes for the game.
 * Section Four - Relevant Implications.
-* Section Five -.
-
-
+* Section Five - Significant Game Changes - Includes versions, what I changed and why, possible alternatives and options, screenshots and more.
