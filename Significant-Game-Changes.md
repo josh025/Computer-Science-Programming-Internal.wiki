@@ -12,10 +12,4 @@
 [Added the level system, where when the score is divisible by 25, increase the level and set the score back to 0.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/e28553c64d757a7929ed409f06de5b0071699875/Assessment/Form1.cs)
 
 
-
-
-
-
-
-
-
+[Added power up a bottle to the game with that only comes every few seconds and will eventually have a power-up or disadvantage.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/cb5d7a9a22b32f7ea27ce8479659bc3be0518721/Assessment/Form1.cs)
