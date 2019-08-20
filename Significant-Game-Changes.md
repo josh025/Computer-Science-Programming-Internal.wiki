@@ -1,6 +1,5 @@
 # Significant Game Changes
 
-
 [Set up the basis of the C# program.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/6b41bf350818cbe5e783a9403eccd78fbcb3e775/Assessment/Form1.cs)
 
 
@@ -8,6 +7,12 @@
 
 
 [Set up the surfer to move around the panel to dodge the sharks as well as the instructions showing when the game loads.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/c715e4e7e42aac1621bf7a0a0f81401f512606aa/Assessment/Form1.cs)
+
+
+[Added the level system, where when the score is divisible by 25, increase the level and set the score back to 0.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/e28553c64d757a7929ed409f06de5b0071699875/Assessment/Form1.cs)
+
+
+
 
 
 
