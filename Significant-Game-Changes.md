@@ -15,4 +15,4 @@
 [Added power up a bottle to the game with that only comes every few seconds and will eventually have a power-up or disadvantage.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/cb5d7a9a22b32f7ea27ce8479659bc3be0518721/Assessment/Form1.cs)
 
 
-[Made the starting position of the sharks, surfer, bottle etc better. Edited the way that sharks and bottle come from to comply with the assessment criteria. Also fixed minor bugs.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/7aec5b2075207317ffb30f2e5a5b301f9024f9a8/Assessment/Form1.cs)
+[Made the starting position of the sharks, surfer, bottle etc better. Edited the way that sharks and bottle come from to comply with the assessment criteria. I also added a difficulty system which changes the number of lives depending on the selected difficulty. Also fixed minor bugs.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/7aec5b2075207317ffb30f2e5a5b301f9024f9a8/Assessment/Form1.cs)
