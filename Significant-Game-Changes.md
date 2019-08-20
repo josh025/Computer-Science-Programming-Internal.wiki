@@ -16,3 +16,8 @@
 
 
 [Made the starting position of the sharks, surfer, bottle etc better. Edited the way that sharks and bottle come from to comply with the assessment criteria. I also added a difficulty system which changes the number of lives depending on the selected difficulty. Also fixed minor bugs.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/7aec5b2075207317ffb30f2e5a5b301f9024f9a8/Assessment/Form1.cs)
+
+
+[Made the starting position of the sharks, surfer, bottle etc better. Edited the way that sharks and bottle come from to comply with the assessment criteria. I also added a difficulty system which changes the number of lives depending on the selected difficulty. Also fixed minor bugs.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/b4474d07d92c26ad9e92dbc33453bc6788a91fb0/Assessment/Form1.cs)
+
+
