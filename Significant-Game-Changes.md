@@ -1,10 +1,15 @@
 # Significant Game Changes
 
 
-[Set up the basis of the C# program](https://github.com/josh025/Computer-Science-Programming-Internal/blob/6b41bf350818cbe5e783a9403eccd78fbcb3e775/Assessment/Form1.cs)
+[Set up the basis of the C# program.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/6b41bf350818cbe5e783a9403eccd78fbcb3e775/Assessment/Form1.cs)
 
 
-[Set up the surfer and sharks on the panel and set the sharks to moving down the panel, then when touching the bottom of the panel, going back to the top and repeating](https://github.com/josh025/Computer-Science-Programming-Internal/blob/2c19f037c8235823ee7c36d042bb732830ffa889/Assessment/Form1.cs)
+[Set up the surfer and sharks on the panel and set the sharks to moving down the panel, then when touching the bottom of the panel, going back to the top and repeating.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/2c19f037c8235823ee7c36d042bb732830ffa889/Assessment/Form1.cs)
+
+
+[Set up the surfer to move around the panel to dodge the sharks as well as the instructions showing when the game loads.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/c715e4e7e42aac1621bf7a0a0f81401f512606aa/Assessment/Form1.cs)
+
+
 
 
 
