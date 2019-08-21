@@ -27,7 +27,19 @@
 [Added the advantage/ disadvantage to give the user it for the game completely. Edited validation to the username textbox more.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/e2037c8dc8d1e488ec3b87aded694d8b39794329/Assessment/Form1.cs)
 
 
-[Added a countdown to the game starting to show the user that the game starts in 3 seconds.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/988cdfa660572b88d8a09db0125e82724005f19f/Assessment/Form1.cs)
+[Added a countdown to the game starting to show the user that the game starts in 3 seconds. This gives the user a warning and helps them to know when the game starts](https://github.com/josh025/Computer-Science-Programming-Internal/blob/988cdfa660572b88d8a09db0125e82724005f19f/Assessment/Form1.cs)
 
 
 [Increased commenting for all parts of the code.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/485b37b9746d85e875ff7f7ce4df1251adb6fd4f/Assessment/Form1.cs)
+
+
+[More commenting for all parts of the code.](https://github.com/josh025/Computer-Science-Programming-Internal/commit/762b2d302aa23416326540a01713cd1a3cdceb20)
+
+
+[More commenting for all parts of the code.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/3fea63c246926d8e209b70730ca9253fff7d41c3/Assessment/Form1.cs)
+
+
+[More commenting for all parts of the code.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/3fea63c246926d8e209b70730ca9253fff7d41c3/Assessment/Form1.cs)
+
+
+[Finished game.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/22b75bd983441ef1c162c816e3fdb2acae830298/Assessment/Form1.cs)
