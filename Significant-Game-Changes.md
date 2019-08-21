@@ -22,3 +22,12 @@
 
 
 [Generate a random number for the bottle to give the user a random advantage or disadvantage. Added more validation to the username input. Made the surfer move faster to be able to dodge the sharks at the higher levels of the game. Also increased the bottle speed along with the surfer. Improved the images of the game to be more suitable and copyright free. Increased the size of the surfer and sharks.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/ec3c8fe6108ca8f64f352c795ed85966c4e0f8e0/Assessment/Form1.cs)
+
+
+[Added the advantage/ disadvantage to give the user it for the game completely. Edited validation to the username textbox more.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/e2037c8dc8d1e488ec3b87aded694d8b39794329/Assessment/Form1.cs)
+
+
+[Added a countdown to the game starting to show the user that the game starts in 3 seconds.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/988cdfa660572b88d8a09db0125e82724005f19f/Assessment/Form1.cs)
+
+
+[Increased commenting for all parts of the code.](https://github.com/josh025/Computer-Science-Programming-Internal/blob/485b37b9746d85e875ff7f7ce4df1251adb6fd4f/Assessment/Form1.cs)
