@@ -6,4 +6,4 @@
 
 
 
-Powered By [teenjobs.co.nz](https://www.teenjobs.co.nz)
+Powered by [teenjobs.co.nz](https://www.teenjobs.co.nz)
