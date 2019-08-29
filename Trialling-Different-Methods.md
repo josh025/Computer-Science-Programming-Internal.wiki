@@ -15,3 +15,18 @@ During the process of making the game, I made some significant changes to the la
 * **Edited the background of the panel.** I had originally decided that I would make the panel have an ocean background image, however good quality, copyright images were hard to find and when I did find a good image, the blue sharks did not contrast well with the blue waves, therefore I decided to make the panel background colour white, so that the sharks, bottle and surfer all contrast well, to make the game more functional so the user can see the incoming sharks, despite the game not being as realistic for the end-user. **See the before and after screenshots of the game below.**
 
 * **Added a game countdown to show when it starts.** Originally, when a difficulty button was pressed, the game would instantly start, however, I believed that it would lead to a diminished user experience, therefore I decided to add a 3-second countdown to give the player warning to get ready because the game is about to start. This change will lead to an increased user experience as they don't lose a life because they were not ready for the game to start. 
+
+
+**Opening screen before image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/beforeinstructions.PNG?raw=true)
+
+**Opening screen after image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/afterinstructions.PNG?raw=true)
+
+
+
+**Background of the panel before image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/beforebackground.PNG?raw=true)
+
+**Background of the panel after image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/afterbackground.PNG?raw=true)
