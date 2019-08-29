@@ -30,3 +30,6 @@ During the process of making the game, I made some significant changes to the la
 
 **Background of the panel after image:**
 ![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/afterbackground.PNG?raw=true)
+
+
+[Video of the finished game](https://drive.google.com/file/d/1fxTGD7Q77euMuhicuRb6ILEDV-jBWCNt/view?usp=sharing)
